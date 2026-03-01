@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cart - SmartRetail</title>
+    <link rel="stylesheet" href="cart.css">
+</head>
+<body>
+    <nav class="nav">
+        <h2>SmartRetail</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+
+    <h1>Your Cart</h1>
+    <div class="cfull">
+        <div class="ci">
+            <h3>Laptop</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXUX-a2bOIHmCsO7XnOJGigQ5ahtplXvQlFg&s.jpg" width="150px" height="75px">
+
+            <p>Price: ₹50,000</p>
+            <p>Quantity:1</p>
+        </div>
+        <div class="ci">
+            <h3>Smartphone</h3>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRh3abyYXYj6_5rUoBWVeLaOCENC6pl2kOYUA&s.jpg" width="150px" height="75px">
+
+            <p>Price: ₹15,000</p>
+            <p>Quantity:2</p>
+        </div>
+    </div>
+
+    <h2>Total: ₹89,000</h2>
+    <button>Proceed to Billing</button>
+    <button onclick="showTotal()">Show Total</button>
+
+    <script>
+        function showTotal() {
+            var total = 85000;
+            alert("Total amount is ₹" + total);
+        }
+    </script>
+</body>
+</html>
